@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ilia AI 🤖</title>
+    <style>
+      body { font-family: sans-serif; direction: rtl; background: #f9f9f9; margin: 50px; }
+      .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+      h2 { text-align: center; }
+      textarea { width: 100%; height: 100px; margin-top: 10px; padding: 10px; font-size: 16px; border-radius: 6px; border: 1px solid #ccc; }
+      button { margin-top: 10px; padding: 10px 20px; border: none; background: #0078ff; color: white; border-radius: 6px; font-size: 16px; cursor: pointer; }
+      button:hover { background: #005fcc; }
+      .reply { background: #f3f3f3; padding: 15px; border-radius: 8px; margin-top: 20px; line-height: 1.8; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>🤖 Ilia AI</h2>
+      <form method="post">
+        <textarea name="message" placeholder="پیامت رو بنویس...">{{ message or '' }}</textarea>
+        <button type="submit">ارسال</button>
+      </form>
+      {% if reply %}
+      <div class="reply">
+        <b>پاسخ ایلیا:</b><br>
+        {{ reply }}
+      </div>
+      {% endif %}
+    </div>
+  </body>
+</html>
